@@ -1,0 +1,6 @@
+com/example/order/service/OrderService.class
+com/example/order/controller/OrderController.class
+com/example/order/client/ProductServiceClient.class
+com/example/order/runner/PressureTestRunner.class
+com/example/order/OrderServiceApplication.class
+com/example/order/config/AppConfig.class
